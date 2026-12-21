@@ -1,0 +1,29 @@
+card        diff   glimmer    strata       q4u
+diag-004    d4      0.91✓     0.91✓     1.00✓
+diag-005    d4      0.60✗     1.00✓     0.60✗
+diag-006    d4      1.00✓     1.00✓     0.89✓
+diag-009    d4      1.00✓     1.00✓     1.00✓
+diag-105    d4      0.80✓     1.00✓     0.80✓
+diag-110    d4      0.90✓     0.90✓     0.70✓
+diag-111    d4      1.00✓     1.00✓     1.00✓
+diag-003    d3      1.00✓     1.00✓     1.00✓
+diag-007    d3      0.56✗     0.89✓     0.89✓
+diag-010    d3      1.00✓     1.00✓     0.90✓
+diag-011    d3      0.78✓     0.67✗     0.67✗
+diag-101    d3      1.00✓     1.00✓     0.82✓
+ops-004     d5      0.81✓     0.94✓     0.94✓
+ops-008     d5      1.00✓     1.00✓     0.93✓
+ops-002     d4      0.71✓     0.71✓     0.00✗
+ops-003     d4      0.69✗     0.69✗     0.77✓
+ops-006     d4      1.00✓     1.00✓     1.00✓
+ops-101     d4      0.56✗     0.44✗     0.44✗
+verify-003  d4      1.00✓     1.00✓     1.00✓
+verify-004  d4      1.00✓     1.00✓     1.00✓
+
+glimmer  pass 16/20 mean 0.866 | wall 59 min, median 167s/card | median answer 6144 chars | median tool calls 12 | continued 0
+strata   pass 17/20 mean 0.907 | wall 84 min, median 222s/card | median answer 10791 chars | median tool calls 14 | continued 0
+q4u      pass 16/20 mean 0.817 | wall 65 min, median 181s/card | median answer 6860 chars | median tool calls 7 | continued 0
+
+glimmer - strata: mean -0.041 (SE 0.029) | glimmer higher on 2, lower on 4, tied 14
+glimmer - q4u: mean +0.049 (SE 0.044) | glimmer higher on 8, lower on 4, tied 8
+strata - q4u: mean +0.090 (SE 0.042) | strata higher on 8, lower on 2, tied 10

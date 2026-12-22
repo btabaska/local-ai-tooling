@@ -1,0 +1,12 @@
+# lane              needle sizes   ready-check                                                      [bench flags]
+glimmer-q4k-basalt  100000,240000  conv:glimmer-q4k
+glimmer             100000,125000  now
+q4u                 100000,240000  now
+q4-basalt           100000,240000  ok:D:\llm\models\basalt\Qwen4-35B-A3B-NVFP4.basalt
+strata              100000,125000  now
+fn-basalt           100000,125000  conv:fn-ista
+fn-ud-basalt        100000,125000  ok:D:\llm\models\basalt\Qwen3.8-FN-UD-IQ3_XXS.basalt
+mistral5-basalt     100000,240000  ok:D:\llm\models\basalt\Mistral-5-Nano-Preview-MXFP4.basalt
+mistral5-lcpp       100000,240000  ok:D:\llm\models\mistral5\NemoChonk-Nano-95B-A7B-Preview-UD-Q4_K_XL-00002-of-00002.gguf
+dsv41-basalt        100000         ok:D:\llm\models\basalt\DeepSeek-V4.1-Flash-1214-UD-IQ1_M.basalt
+dsv41-lcpp          100000         ok:D:\llm\models\deepseek41\dspark-DeepSeek-V4.1-Flash-1214-Q8_0.gguf

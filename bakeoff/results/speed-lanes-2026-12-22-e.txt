@@ -1,0 +1,5 @@
+# pass e: llama.cpp with 4096-token batches for the two RAM-heavy models (prompt-speed tuning), and
+# dsv41-lcpp again (pass d had no DSpark drafter file: worker B was stopped before it fetched it)
+mistral5-lcpp-ub4k  100000         now
+dsv41-lcpp          100000         ok:D:\llm\models\deepseek41\dspark-DeepSeek-V4.1-Flash-1214-Q8_0.gguf
+dsv41-lcpp-ub4k     100000         ok:D:\llm\models\deepseek41\dspark-DeepSeek-V4.1-Flash-1214-Q8_0.gguf

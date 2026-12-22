@@ -1,0 +1,14 @@
+# pass c (11:00): ready lanes first, then the ones still downloading; needle v2 everywhere.
+# Qwen-tokenizer lanes are sized ~7 % under their window (110K for 131K lanes, 230K for 262K).
+fn-basalt           110000         now
+q4u-basalt          100000,230000  now
+mistral5-lcpp       100000,240000  now
+fn-ud-basalt        110000         ok:D:\llm\models\basalt\Qwen3.8-FN-UD-IQ3_XXS.basalt
+mistral5-basalt     100000,240000  ok:D:\llm\models\basalt\Mistral-5-Nano-Preview-MXFP4.basalt
+glimmer-b13604      100000,240000  now   --needle-only
+glimmer-q4k-basalt  240000         now   --needle-only
+strata              110000         now   --needle-only
+q4u                 230000         now   --needle-only
+q4-basalt           230000         now   --needle-only
+dsv41-lcpp          100000         ok:D:\llm\models\deepseek41\dspark-DeepSeek-V4.1-Flash-1214-Q8_0.gguf
+dsv41-basalt        100000         ok:D:\llm\models\basalt\DeepSeek-V4.1-Flash-1214-UD-IQ1_M.basalt

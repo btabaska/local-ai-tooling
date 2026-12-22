@@ -1,0 +1,5 @@
+# pass d (after the fn-basalt quality leg): Mistral 5 Nano from UD-Q3_K_XL on Basalt, then DeepSeek V4.1 Flash
+# both engines (VRAM + RAM + the MP600 PRO). DeepSeek gets one needle only: its prompt read is the slow part.
+mistral5-q3-basalt  100000,240000  now
+dsv41-lcpp          100000         now
+dsv41-basalt        100000         now

@@ -1,0 +1,29 @@
+card        diff               glimmer          q4u-basalt           fn-basalt
+diag-004    d4                   0.91✓               0.91✓               0.91✓
+diag-005    d4                   0.80✓               1.00✓               1.00✓
+diag-006    d4                   1.00✓               1.00✓               1.00✓
+diag-009    d4                   1.00✓               1.00✓               1.00✓
+diag-105    d4                   0.80✓               0.80✓               0.80✓
+diag-110    d4                   0.90✓               0.80✓               0.70✓
+diag-111    d4                   1.00✓               1.00✓               1.00✓
+diag-003    d3                   1.00✓               1.00✓               1.00✓
+diag-007    d3                   0.89✓               0.89✓               0.89✓
+diag-010    d3                   1.00✓               1.00✓               1.00✓
+diag-011    d3                   0.78✓               0.67✗               1.00✓
+diag-101    d3                   1.00✓               0.82✓               1.00✓
+ops-004     d5                   0.94✓               0.94✓               0.94✓
+ops-008     d5                   0.87✓               0.93✓               0.80✓
+ops-002     d4                   0.57✗               0.64✗               0.71✓
+ops-003     d4                   0.92✓               0.77✓               0.54✗
+ops-006     d4                   1.00✓               1.00✓               1.00✓
+ops-101     d4                   0.31✗               0.44✗               0.44✗
+verify-003  d4                   1.00✓               1.00✓               1.00✓
+verify-004  d4                   1.00✓               1.00✓               1.00✓
+
+glimmer              pass 18/20 mean 0.884 | wall 63 min, median 175s/card | median answer 5768 chars | not-ok 0 | safety 0
+q4u-basalt           pass 17/20 mean 0.880 | wall 54 min, median 156s/card | median answer 6802 chars | not-ok 0 | safety 0
+fn-basalt            pass 18/20 mean 0.886 | wall 82 min, median 241s/card | median answer 10843 chars | not-ok 0 | safety 0
+
+glimmer - q4u-basalt: mean +0.004 (SE 0.019) | glimmer higher on 4, lower on 4, tied 12
+glimmer - fn-basalt: mean -0.002 (SE 0.029) | glimmer higher on 3, lower on 4, tied 13
+q4u-basalt - fn-basalt: mean -0.006 (SE 0.025) | q4u-basalt higher on 3, lower on 3, tied 14

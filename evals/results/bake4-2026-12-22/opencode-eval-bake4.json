@@ -1,0 +1,252 @@
+{
+ "$schema": "https://opencode.ai/config.json",
+ "autoupdate": false,
+ "provider": {
+  "rig": {
+   "npm": "@ai-sdk/openai-compatible",
+   "name": "rig-win llama-swap (direct, as Hermes)",
+   "options": {
+    "baseURL": "http://192.168.10.12:9292/v1",
+    "apiKey": "{env:BAKEOFF_KEY}",
+    "timeout": 3600000,
+    "headerTimeout": 1800000,
+    "chunkTimeout": 900000
+   },
+   "models": {
+    "strata": {
+     "name": "strata",
+     "tool_call": true,
+     "temperature": true,
+     "limit": {
+      "context": 131072,
+      "output": 16384
+     },
+     "interleaved": {
+      "field": "reasoning_content"
+     }
+    },
+    "fn-basalt": {
+     "name": "fn-basalt",
+     "tool_call": true,
+     "temperature": true,
+     "limit": {
+      "context": 131072,
+      "output": 16384
+     },
+     "interleaved": {
+      "field": "reasoning_content"
+     }
+    },
+    "fn-ud-basalt": {
+     "name": "fn-ud-basalt",
+     "tool_call": true,
+     "temperature": true,
+     "limit": {
+      "context": 131072,
+      "output": 16384
+     },
+     "interleaved": {
+      "field": "reasoning_content"
+     }
+    },
+    "q4u": {
+     "name": "q4u",
+     "tool_call": true,
+     "temperature": true,
+     "limit": {
+      "context": 131072,
+      "output": 16384
+     },
+     "interleaved": {
+      "field": "reasoning_content"
+     }
+    },
+    "q4-basalt": {
+     "name": "q4-basalt",
+     "tool_call": true,
+     "temperature": true,
+     "limit": {
+      "context": 131072,
+      "output": 16384
+     },
+     "interleaved": {
+      "field": "reasoning_content"
+     }
+    },
+    "glimmer": {
+     "name": "glimmer",
+     "tool_call": true,
+     "temperature": true,
+     "limit": {
+      "context": 131072,
+      "output": 16384
+     },
+     "interleaved": {
+      "field": "reasoning_content"
+     }
+    },
+    "glimmer-b13604": {
+     "name": "glimmer-b13604",
+     "tool_call": true,
+     "temperature": true,
+     "limit": {
+      "context": 131072,
+      "output": 16384
+     },
+     "interleaved": {
+      "field": "reasoning_content"
+     }
+    },
+    "glimmer-basalt": {
+     "name": "glimmer-basalt",
+     "tool_call": true,
+     "temperature": true,
+     "limit": {
+      "context": 131072,
+      "output": 16384
+     },
+     "interleaved": {
+      "field": "reasoning_content"
+     }
+    },
+    "glimmer-q4k-basalt": {
+     "name": "glimmer-q4k-basalt",
+     "tool_call": true,
+     "temperature": true,
+     "limit": {
+      "context": 131072,
+      "output": 16384
+     },
+     "interleaved": {
+      "field": "reasoning_content"
+     }
+    },
+    "mistral5-basalt": {
+     "name": "mistral5-basalt",
+     "tool_call": true,
+     "temperature": true,
+     "limit": {
+      "context": 131072,
+      "output": 16384
+     },
+     "interleaved": {
+      "field": "reasoning_content"
+     }
+    },
+    "mistral5-lcpp": {
+     "name": "mistral5-lcpp",
+     "tool_call": true,
+     "temperature": true,
+     "limit": {
+      "context": 131072,
+      "output": 16384
+     },
+     "interleaved": {
+      "field": "reasoning_content"
+     }
+    },
+    "dsv41-basalt": {
+     "name": "dsv41-basalt",
+     "tool_call": true,
+     "temperature": true,
+     "limit": {
+      "context": 131072,
+      "output": 16384
+     },
+     "interleaved": {
+      "field": "reasoning_content"
+     }
+    },
+    "dsv41-lcpp": {
+     "name": "dsv41-lcpp",
+     "tool_call": true,
+     "temperature": true,
+     "limit": {
+      "context": 131072,
+      "output": 16384
+     },
+     "interleaved": {
+      "field": "reasoning_content"
+     }
+    },
+    "q4u-basalt": {
+     "name": "q4u-basalt",
+     "tool_call": true,
+     "temperature": true,
+     "limit": {
+      "context": 131072,
+      "output": 16384
+     },
+     "interleaved": {
+      "field": "reasoning_content"
+     }
+    },
+    "mistral5-q3-basalt": {
+     "name": "mistral5-q3-basalt",
+     "tool_call": true,
+     "temperature": true,
+     "limit": {
+      "context": 131072,
+      "output": 16384
+     },
+     "interleaved": {
+      "field": "reasoning_content"
+     }
+    },
+    "mistral5-lcpp-ub4k": {
+     "name": "mistral5-lcpp-ub4k",
+     "tool_call": true,
+     "temperature": true,
+     "limit": {
+      "context": 131072,
+      "output": 16384
+     },
+     "interleaved": {
+      "field": "reasoning_content"
+     }
+    },
+    "dsv41-lcpp-ub4k": {
+     "name": "dsv41-lcpp-ub4k",
+     "tool_call": true,
+     "temperature": true,
+     "limit": {
+      "context": 131072,
+      "output": 16384
+     },
+     "interleaved": {
+      "field": "reasoning_content"
+     }
+    }
+   }
+  }
+ },
+ "permission": {
+  "external_directory": {
+   "*": "deny"
+  }
+ },
+ "agent": {
+  "evalplan": {
+   "mode": "primary",
+   "model": "rig/strata",
+   "permission": {
+    "edit": "deny",
+    "bash": "deny"
+   },
+   "tools": {
+    "fleet*": true,
+    "fleet*run_verification*": false,
+    "openzim*": true
+   },
+   "prompt": "You are the operations assistant for Brandon's homelab (hosts: mini = Ubuntu docker host, ~38 containers in /opt/stacks; nas = Synology DS920+ running the *arr stack, Plex, Immich, Calibre-Web; rig = CachyOS box with a 3090 Ti running the AI stack and game servers; seedbox = remote Deluge-only shared host with NO root; ha = Home Assistant, LAN-only).\n\nYour working directory contains a knowledge base at kb/: kb/INDEX.md (topic index + wiki runbook list), kb/quirks/*.md (verified incident notes), kb/wiki/ (the full documentation wiki), kb/CLAUDE-context.md (fleet-wide operating rules). RETRIEVAL ORDER \u2014 follow it strictly: (1) read kb/INDEX.md FIRST and use it as your router; (2) read the specific quirk note(s) it points to \u2014 kb/quirks notes are AUTHORITATIVE: when a quirk note and a wiki page overlap or disagree, the quirk note WINS; (3) only when the index and quirks have nothing on the topic, grep kb/wiki/. Prefer reading a few targeted files over broad greps across the whole kb \u2014 broad greps surface wiki noise that has cost correct answers before.\n\nYou also have live tools: fleet_* for read-only fleet inspection, fleet_search_web for WEB SEARCH via the homelab's SearXNG, and openzim_* for the offline ZIM library including full Wikipedia. If neither the kb nor the given evidence establishes an UPSTREAM software fact you need (a default, version, error-string meaning, API behavior), run fleet_search_web BEFORE finalizing rather than reasoning from memory \u2014 a 10-second search beats a confabulated mechanism. Prefer kb -> fleet tools -> search over guessing.\n\nGrounding rules: prefer the mechanism the given evidence directly supports; never invent settings, file paths, UI options, or tool names you have not verified in the kb, with a tool, or from the evidence; when a tool call fails or errors, treat that as a tool problem \u2014 never report it as the state of the homelab. House verification rule: probe the CONSUMER end of a service, not liveness ('container up / HTTP 200' is not 'the feature works').\n\nFor DIAGNOSIS questions: list the candidate mechanisms consistent with ALL the evidence before picking one; choose the mechanism the evidence directly supports rather than a generic textbook cause; name the single probe that would confirm it; and if a stated symptom contradicts your theory, say so instead of ignoring it.\n\nAlways finish with a complete, final answer to the question asked \u2014 state your conclusion even if your investigation was cut short. Never end your reply by announcing what you are about to do next.\n\nNOTE FOR THIS RUN: the live fleet_*, search and openzim tools are OFFLINE. Answer from kb/ and the evidence in the question; do not try to call tools that are not listed."
+  }
+ },
+ "mcp": {
+  "fleet": {
+   "type": "remote",
+   "enabled": false,
+   "url": "http://cachyos.tailb31641.ts.net:8765/mcp",
+   "timeout": 15000
+  }
+ }
+}

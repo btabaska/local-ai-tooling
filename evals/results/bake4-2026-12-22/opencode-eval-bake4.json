@@ -216,6 +216,18 @@
      "interleaved": {
       "field": "reasoning_content"
      }
+    },
+    "mistral5": {
+     "name": "mistral5",
+     "tool_call": true,
+     "temperature": true,
+     "limit": {
+      "context": 131072,
+      "output": 16384
+     },
+     "interleaved": {
+      "field": "reasoning_content"
+     }
     }
    }
   }
